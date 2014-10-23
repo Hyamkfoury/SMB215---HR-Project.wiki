@@ -16,6 +16,6 @@ Vous trouverez ci-dessous les tâches accomplies pour créer une application de 
 **# 2-	Difficultés Rencontrées**
 Etre familier avec  JDeveloper
 
-**# 3-	Propositions pour mieux faire: **
+****# 3-	Propositions pour mieux faire: ****
 Des Fonctions Complètes d’un « Workflow Engine » avec une interface utilisateur graphique permettant à l'utilisateur de définir les multi-étapes du  flux de travail « Workflow ». (Workflow Java et le script interface Java et HTML).
 
